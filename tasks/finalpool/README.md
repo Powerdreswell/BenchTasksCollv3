@@ -1,1 +1,3 @@
-# Final Pool\n\nImplemented tasks aggregated from the Task Tracker.\n
+# Final Pool
+
+Implemented tasks aggregated from the Task Tracker.
